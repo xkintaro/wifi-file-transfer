@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,21 @@ Backend Express ile yazılmıştır ve dosyaları bilgisayarınızdaki `uploads`
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`React` · `Vite` · `Kintaro UI` · `React Icons` · `CSS` · `Node.js` · `Express` · `Multer` · `Archiver`
+### Frontend
+
+- `React`: kullanıcı arayüzü
+- `Vite`: geliştirme sunucusu ve derleme
+- `Kintaro UI`: arayüz bileşenleri
+- `React Icons`: simgeler
+
+### Backend
+
+- `Node.js`: sunucu ortamı
+- `Express`: API sunucusu
+- `Multer`: dosya yükleme
+- `Archiver`: ZIP indirme
+- `CORS`: frontend'den gelen isteklere izin verme
+- `dotenv`: port ayarını `.env` dosyasından okuma
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -120,9 +134,9 @@ Uygulamayı şu adreste açın: [http://localhost:5076](http://localhost:5076). 
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="md/20260311100927157.jpg" width="100%" />
+<img src="readme-assets/gallery/01.jpg" width="100%" />
 
-<img src="md/20260311100927226.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -131,5 +145,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

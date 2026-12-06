@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,21 @@ The backend is built with Express and keeps the files in the `uploads` folder on
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `Kintaro UI` · `React Icons` · `CSS` · `Node.js` · `Express` · `Multer` · `Archiver`
+### Frontend
+
+- `React`: user interface
+- `Vite`: development server and build
+- `Kintaro UI`: interface components
+- `React Icons`: icons
+
+### Backend
+
+- `Node.js`: server runtime
+- `Express`: API server
+- `Multer`: file uploads
+- `Archiver`: ZIP downloads
+- `CORS`: allowing requests from the frontend
+- `dotenv`: reading the port setting from the `.env` file
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -120,9 +134,9 @@ Open the app at [http://localhost:5076](http://localhost:5076). On another devic
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="md/20260311100927157.jpg" width="100%" />
+<img src="readme-assets/gallery/01.jpg" width="100%" />
 
-<img src="md/20260311100927226.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -131,5 +145,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
